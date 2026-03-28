@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Sistem Informasi Akademik</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="navbar">
+  <h2>SIAKAD</h2>
+  <ul>
+    <li onclick="showPage('dashboard')">Dashboard</li>
+    <li onclick="showPage('jadwal')">Jadwal</li>
+    <li onclick="showPage('pengumuman')">Pengumuman</li>
+    <li onclick="showPage('profil')">Profil</li>
+  </ul>
+</div>
+
+<div id="dashboard" class="page active">
+  <h1>Dashboard</h1>
+  <p>Selamat datang di Sistem Informasi Akademik.</p>
+
+  <div class="info-box">
+    <h3>Status Akademik</h3>
+    <p>Aktif</p>
+  </div>
+
+  <div class="info-box">
+    <h3>Keterangan</h3>
+    <p id="randomText"></p>
+  </div>
+</div>
+
+<div id="jadwal" class="page">
+  <h1>Jadwal Pelajaran</h1>
+  <ul>
+    <li>Senin - Matematika</li>
+    <li>Selasa - Bahasa Indonesia</li>
+    <li>Rabu - IPA</li>
+    <li>Kamis - IPS</li>
+    <li>Jumat - Seni</li>
+  </ul>
+</div>
+
+<div id="pengumuman" class="page">
+  <h1>Pengumuman</h1>
+
+  <div class="card">
+    <h3>Pembaruan Sistem</h3>
+    <p>Sistem diperbarui untuk meningkatkan kenyamanan pengguna.</p>
+  </div>
+
+  <div class="card secret-trigger" onclick="hint()">
+    <h3>Catatan Tambahan</h3>
+    <p>Ada hal yang belum selesai...</p>
+  </div>
+</div>
+
+<div id="profil" class="page">
+  <h1>Profil Siswa</h1>
+  <p>Nama: ********</p>
+  <p>Status: Aktif</p>
+  <p>Keterangan: <span id="kode"></span></p>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
